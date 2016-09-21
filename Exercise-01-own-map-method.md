@@ -21,6 +21,8 @@ Welcome to the velocity_test wiki!
      alias_method :my_map_3, :map
     end
 
+> Method call as below 
+
     > [1,2,3].my_map_1(&:to_s)
     => ["1", "2", "3"]
     > [1,2,3].my_map_2(&:to_s)
